@@ -1,0 +1,13 @@
+{
+   "version": 3,
+   "rules": [
+      {
+         "domain_suffix": [
+            "550735.xyz",
+            "it.me",
+            "",
+            "xchina.co"
+         ]
+      }
+   ]
+}
