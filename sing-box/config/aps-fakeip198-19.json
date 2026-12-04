@@ -129,7 +129,7 @@
       {"tag": "Cloudflare","type": "remote","format": "source","url": "https://gh-proxy.com/https://raw.githubusercontent.com/start2021-better/rules/main/sing-box/config/Cloudflare.json"},
       {"tag": "myproxy-mini","type": "remote","format": "binary","url": "https://gh-proxy.com/https://raw.githubusercontent.com/start2021-better/rules/main/sing-box/config/myproxy-mini.srs"},
       {"tag": "myproxy-guowai-vd","type": "remote","format": "source","url": "https://gh-proxy.com/https://raw.githubusercontent.com/start2021-better/rules/main/sing-box/config/proxy-guowai-vd.json"},
-      {"tag": "my-direct","type": "remote","format": "source","url": "https://gh-proxy.com/https://raw.githubusercontent.com/start2021-better/rules/main/sing-box/config/my-direct.json"}
+      {"tag": "my-direct","type": "remote","format": "source","url": "https://gh-proxy.com/https://raw.githubusercontent.com/start2021-better/rules/main/sing-box/config/my-direct99.json"}
     ],
     "final": "🐟 漏网之鱼",
     "default_http_client": "直连下载",
