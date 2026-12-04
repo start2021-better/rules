@@ -3,6 +3,7 @@
    "rules": [
       {
          "domain_suffix": [
+            "ip111.cn",
             "550735.xyz",
             "de5.net",
             "ggff.net",
@@ -10,9 +11,8 @@
             "de5.net",
             "dpdns.org",
             "cloudns.ch",
-            "de5.net",
-            "ip111.cn"
-         ]
+            "de5.net"
+            ]
       }
    ]
 }
